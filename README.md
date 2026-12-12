@@ -1,7 +1,12 @@
 <div align="center">
 
-<img src="voyage-logo-white.png#gh-dark-mode-only" alt="Voyage" width="360" />
-<img src="voyage-logo-black.png#gh-light-mode-only" alt="Voyage" width="360" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="voyage-logo-white.png">
+  <source media="(prefers-color-scheme: light)" srcset="voyage-logo-black.png">
+  <img src="voyage-logo-white.png" alt="Voyage logo" width="120" />
+</picture>
+
+# Voyage
 
 ### Your day, actually in sync with itself.
 
