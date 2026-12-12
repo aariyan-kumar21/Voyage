@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="voyage-logo-white.png">
-  <source media="(prefers-color-scheme: light)" srcset="voyage-logo-black.png">
-  <img src="voyage-logo-white.png" alt="Voyage logo" width="120" />
-</picture>
+<img src="voyage-logo-white.png" alt="Voyage logo" width="120" />
 
 # Voyage
 
