@@ -104,7 +104,6 @@ The irony is that apps built to reduce friction end up creating an administrativ
 Voyage is a **static, framework-free frontend** served by Vercel, backed by a handful of **serverless functions** that own authentication, persistence and AI access. Secrets (database URI, AI keys, signing secret) never reach the browser.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#0d1117", "primaryColor": "#2d333b", "primaryTextColor": "#ffffff", "primaryBorderColor": "#6e7681", "lineColor": "#c9d1d9", "secondaryColor": "#30363d", "tertiaryColor": "#161b22", "textColor": "#ffffff", "mainBkg": "#2d333b", "clusterBkg": "#161b22", "clusterBorder": "#484f58", "edgeLabelBackground": "#0d1117", "actorBkg": "#2d333b", "actorBorder": "#6e7681", "actorTextColor": "#ffffff", "actorLineColor": "#6e7681", "signalColor": "#c9d1d9", "signalTextColor": "#ffffff", "labelBoxBkgColor": "#2d333b", "labelBoxBorderColor": "#6e7681", "labelTextColor": "#ffffff", "noteBkgColor": "#30363d", "noteTextColor": "#ffffff", "noteBorderColor": "#6e7681", "sequenceNumberColor": "#0d1117", "activationBkgColor": "#30363d"}}}%%
 flowchart LR
     subgraph Browser["Browser (Vanilla JS SPA)"]
         UI["index.html + app.js + styles.css"]
@@ -149,7 +148,6 @@ flowchart LR
 ### Authentication
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#0d1117", "primaryColor": "#2d333b", "primaryTextColor": "#ffffff", "primaryBorderColor": "#6e7681", "lineColor": "#c9d1d9", "secondaryColor": "#30363d", "tertiaryColor": "#161b22", "textColor": "#ffffff", "mainBkg": "#2d333b", "clusterBkg": "#161b22", "clusterBorder": "#484f58", "edgeLabelBackground": "#0d1117", "actorBkg": "#2d333b", "actorBorder": "#6e7681", "actorTextColor": "#ffffff", "actorLineColor": "#6e7681", "signalColor": "#c9d1d9", "signalTextColor": "#ffffff", "labelBoxBkgColor": "#2d333b", "labelBoxBorderColor": "#6e7681", "labelTextColor": "#ffffff", "noteBkgColor": "#30363d", "noteTextColor": "#ffffff", "noteBorderColor": "#6e7681", "sequenceNumberColor": "#0d1117", "activationBkgColor": "#30363d"}}}%%
 sequenceDiagram
     autonumber
     participant B as Browser
@@ -175,7 +173,6 @@ sequenceDiagram
 ### Local-first data sync
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#0d1117", "primaryColor": "#2d333b", "primaryTextColor": "#ffffff", "primaryBorderColor": "#6e7681", "lineColor": "#c9d1d9", "secondaryColor": "#30363d", "tertiaryColor": "#161b22", "textColor": "#ffffff", "mainBkg": "#2d333b", "clusterBkg": "#161b22", "clusterBorder": "#484f58", "edgeLabelBackground": "#0d1117", "actorBkg": "#2d333b", "actorBorder": "#6e7681", "actorTextColor": "#ffffff", "actorLineColor": "#6e7681", "signalColor": "#c9d1d9", "signalTextColor": "#ffffff", "labelBoxBkgColor": "#2d333b", "labelBoxBorderColor": "#6e7681", "labelTextColor": "#ffffff", "noteBkgColor": "#30363d", "noteTextColor": "#ffffff", "noteBorderColor": "#6e7681", "sequenceNumberColor": "#0d1117", "activationBkgColor": "#30363d"}}}%%
 sequenceDiagram
     autonumber
     participant UI as UI
@@ -199,7 +196,6 @@ Each user's data is namespaced in the browser as `voyage_user_<id>:<key>`, so tw
 ### AI goal planner
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#0d1117", "primaryColor": "#2d333b", "primaryTextColor": "#ffffff", "primaryBorderColor": "#6e7681", "lineColor": "#c9d1d9", "secondaryColor": "#30363d", "tertiaryColor": "#161b22", "textColor": "#ffffff", "mainBkg": "#2d333b", "clusterBkg": "#161b22", "clusterBorder": "#484f58", "edgeLabelBackground": "#0d1117", "actorBkg": "#2d333b", "actorBorder": "#6e7681", "actorTextColor": "#ffffff", "actorLineColor": "#6e7681", "signalColor": "#c9d1d9", "signalTextColor": "#ffffff", "labelBoxBkgColor": "#2d333b", "labelBoxBorderColor": "#6e7681", "labelTextColor": "#ffffff", "noteBkgColor": "#30363d", "noteTextColor": "#ffffff", "noteBorderColor": "#6e7681", "sequenceNumberColor": "#0d1117", "activationBkgColor": "#30363d"}}}%%
 flowchart TD
     A["User describes a goal"] --> B["POST /api/chat<br/>messages + system prompt + JSON schema"]
     B --> C{"Rate limit<br/>20 / min"}
